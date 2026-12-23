@@ -1,5 +1,195 @@
 [
   {
+    "ticker": "RELTD",
+    "name": "Ravindra Energy Limited",
+    "score": 55,
+    "signal": "WATCH & BUY",
+    "entry": "₹135",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "TECILCHEM",
+    "name": "Tecil Chemicals and Hydro Power Ltd.",
+    "score": 56,
+    "signal": "WATCH & BUY",
+    "entry": "₹14",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "INDPRUD",
+    "name": "Industrial And Prudential Investment Company Limited",
+    "score": 52,
+    "signal": "WATCH & BUY",
+    "entry": "₹6,100",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "APLAPOLLO",
+    "name": "APL Apollo Tubes Limited",
+    "score": 66,
+    "signal": "STRONG BUY",
+    "entry": "₹1,616",
+    "sl": "1298.84",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "SAKSOFT",
+    "name": "Saksoft Limited",
+    "score": 69,
+    "signal": "STRONG BUY",
+    "entry": "₹152",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "BLS",
+    "name": "BLS International Services Limited",
+    "score": 71,
+    "signal": "STRONG BUY",
+    "entry": "₹277",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "MANOMAY",
+    "name": "Manomay Tex India Limited",
+    "score": 61,
+    "signal": "STRONG BUY",
+    "entry": "₹293",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "GHCL",
+    "name": "GHCL Limited",
+    "score": 59,
+    "signal": "WATCH & BUY",
+    "entry": "₹451",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "KIRLOSBROS",
+    "name": "Kirloskar Brothers Limited",
+    "score": 59,
+    "signal": "WATCH & BUY",
+    "entry": "₹1,626",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "WILLAMAGOR",
+    "name": "Williamson Magor & Co. Limited",
+    "score": 50,
+    "signal": "WATCH & BUY",
+    "entry": "₹21",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "HMVL",
+    "name": "Hindustan Media Ventures Limited",
+    "score": 59,
+    "signal": "WATCH & BUY",
+    "entry": "₹103",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "JSWHL",
+    "name": "JSW Holdings Limited",
+    "score": 58,
+    "signal": "WATCH & BUY",
+    "entry": "₹14,399",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "TALBROAUTO",
+    "name": "Talbros Automotive Components Limited",
+    "score": 68,
+    "signal": "STRONG BUY",
+    "entry": "₹444",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "MODIS",
+    "name": "Modi's Navnirman Limited",
+    "score": 69,
+    "signal": "STRONG BUY",
+    "entry": "₹482",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "HALDYNGL",
+    "name": "Haldyn Glass Limited",
+    "score": 64,
+    "signal": "STRONG BUY",
+    "entry": "₹173",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "FIBERWEB",
+    "name": "Fiberweb (India) Limited",
+    "score": 42,
+    "signal": "HOLD",
+    "entry": "₹26",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "UNIENTER",
+    "name": "Uniphos Enterprises Limited",
+    "score": 53,
+    "signal": "WATCH & BUY",
+    "entry": "₹102",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "MBECL",
+    "name": "McNally Bharat Engineering Company Limited",
+    "score": 60,
+    "signal": "BUY NOW",
+    "entry": "₹335",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
+    "ticker": "GPIL",
+    "name": "Godawari Power & Ispat Limited",
+    "score": 54,
+    "signal": "WATCH & BUY",
+    "entry": "₹214",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
+  },
+  {
     "ticker": "UNITEDPOLY",
     "name": "United Polyfab Gujarat Limited",
     "score": 61,
@@ -7,7 +197,7 @@
     "entry": "₹58",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "WAKEFIT",
@@ -17,7 +207,7 @@
     "entry": "₹156",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "PRIVISCL",
@@ -27,7 +217,7 @@
     "entry": "₹4,167",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "THERMAX",
@@ -37,7 +227,7 @@
     "entry": "₹2,694",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "VARMORA",
@@ -47,7 +237,7 @@
     "entry": "₹137",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "TRAVELPLUS",
@@ -57,7 +247,7 @@
     "entry": "₹168",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "GANGAFORGE",
@@ -67,7 +257,7 @@
     "entry": "₹1–₹1",
     "sl": "₹1",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "MONOMARK",
@@ -77,7 +267,7 @@
     "entry": "₹81–₹82",
     "sl": "₹79",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "RUNWALENTR",
@@ -87,7 +277,7 @@
     "entry": "₹269–₹276",
     "sl": "₹260",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "TEMPSENS",
@@ -97,17 +287,7 @@
     "entry": "₹576–₹587",
     "sl": "₹560",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "TECILCHEM",
-    "name": "Tecil Chemicals and Hydro Power Ltd.",
-    "score": 54,
-    "signal": "WATCH & BUY",
-    "entry": "₹14–₹15",
-    "sl": "₹12",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "BOROLTD",
@@ -117,7 +297,7 @@
     "entry": "₹315–₹317",
     "sl": "₹312",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "NIRAJISPAT",
@@ -127,7 +307,7 @@
     "entry": "₹343–₹345",
     "sl": "₹337",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "WELCORP",
@@ -137,7 +317,7 @@
     "entry": "₹2255–₹2300",
     "sl": "₹2176",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "AGROPHOS",
@@ -147,7 +327,7 @@
     "entry": "₹22–₹22",
     "sl": "₹21",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "DIGISPICE",
@@ -157,7 +337,7 @@
     "entry": "₹16–₹16",
     "sl": "₹16",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "INTEGRIS",
@@ -167,17 +347,7 @@
     "entry": "₹476–₹490",
     "sl": "₹466",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "UNIENTER",
-    "name": "Uniphos Enterprises Limited",
-    "score": 53,
-    "signal": "WATCH & BUY",
-    "entry": "₹103–₹105",
-    "sl": "₹102",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "BEML",
@@ -187,7 +357,7 @@
     "entry": "₹2366–₹2407",
     "sl": "₹2339",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "ACI",
@@ -197,7 +367,7 @@
     "entry": "₹546–₹564",
     "sl": "₹536",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "MANYAVAR",
@@ -207,17 +377,7 @@
     "entry": "₹466–₹476",
     "sl": "₹452",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "MBECL",
-    "name": "McNally Bharat Engineering Company Limited",
-    "score": 60,
-    "signal": "BUY NOW",
-    "entry": "₹333–₹340",
-    "sl": "₹326",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "DIGJAMLMTD",
@@ -227,7 +387,7 @@
     "entry": "₹61–₹64",
     "sl": "₹60",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "DALMIASUG",
@@ -237,7 +397,7 @@
     "entry": "₹514–₹524",
     "sl": "₹506",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "POLYMED",
@@ -247,7 +407,7 @@
     "entry": "₹1826–₹1885",
     "sl": "₹1765",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "ISGEC",
@@ -257,7 +417,7 @@
     "entry": "₹968–₹1002",
     "sl": "₹947",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "PROZONER",
@@ -267,7 +427,7 @@
     "entry": "₹60–₹61",
     "sl": "₹60",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "BAHETI",
@@ -277,7 +437,7 @@
     "entry": "₹741–₹806",
     "sl": "₹705",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "SHIVAMILLS",
@@ -287,7 +447,7 @@
     "entry": "₹67–₹68",
     "sl": "₹65",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "NELCAST",
@@ -297,7 +457,7 @@
     "entry": "₹204–₹208",
     "sl": "₹199",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "SHANTIGEAR",
@@ -307,7 +467,7 @@
     "entry": "₹532–₹549",
     "sl": "₹504",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "RSL",
@@ -317,7 +477,7 @@
     "entry": "₹157–₹160",
     "sl": "₹155",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "PNBGILTS",
@@ -327,7 +487,7 @@
     "entry": "₹87–₹89",
     "sl": "₹84",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   },
   {
     "ticker": "CCCL",
@@ -337,166 +497,6 @@
     "entry": "₹10–₹11",
     "sl": "₹10",
     "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "GRSE",
-    "name": "Garden Reach Shipbuilders & Engineers Limited",
-    "score": 61,
-    "signal": "STRONG BUY",
-    "entry": "₹2143–₹2165",
-    "sl": "₹2125",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "ARFIN",
-    "name": "Arfin India Limited",
-    "score": 63,
-    "signal": "STRONG BUY",
-    "entry": "₹122–₹123",
-    "sl": "₹120",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "SIKA",
-    "name": "Sika Interplant Systems Limited",
-    "score": 64,
-    "signal": "STRONG BUY",
-    "entry": "₹853–₹868",
-    "sl": "₹843",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "SPARC",
-    "name": "Sun Pharma Advanced Research Company Limited",
-    "score": 54,
-    "signal": "WATCH & BUY",
-    "entry": "₹175–₹177",
-    "sl": "₹172",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "VTMLTD",
-    "name": "VTM Limited",
-    "score": 59,
-    "signal": "WATCH & BUY",
-    "entry": "₹45–₹46",
-    "sl": "₹45",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "AETHER",
-    "name": "Aether Industries Limited",
-    "score": 64,
-    "signal": "STRONG BUY",
-    "entry": "₹1974–₹2006",
-    "sl": "₹1932",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "BAJAJHCARE",
-    "name": "Bajaj HealthCare Limited",
-    "score": 56,
-    "signal": "WATCH & BUY",
-    "entry": "₹447–₹464",
-    "sl": "₹436",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "SINCLAIR",
-    "name": "Sinclairs Hotels Limited",
-    "score": 59,
-    "signal": "WATCH & BUY",
-    "entry": "₹75–₹76",
-    "sl": "₹74",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "GROBTEA",
-    "name": "The Grob Tea Company Limited",
-    "score": 55,
-    "signal": "WATCH & BUY",
-    "entry": "₹919–₹919",
-    "sl": "₹919",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "ABB",
-    "name": "ABB India Limited",
-    "score": 61,
-    "signal": "STRONG BUY",
-    "entry": "₹7496–₹7555",
-    "sl": "₹7445",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "EICHERMOT",
-    "name": "Eicher Motors Limited",
-    "score": 70,
-    "signal": "WATCH & BUY",
-    "entry": "₹8363–₹8447",
-    "sl": "₹8317",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "SHYAMMETL",
-    "name": "Shyam Metalics and Energy Limited",
-    "score": 68,
-    "signal": "STRONG BUY",
-    "entry": "₹1279–₹1300",
-    "sl": "₹1240",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "BASML",
-    "name": "Bannari Amman Spinning Mills Ltd",
-    "score": 52,
-    "signal": "WATCH & BUY",
-    "entry": "₹21–₹22",
-    "sl": "₹21",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "AJAXENGG",
-    "name": "Ajax Engineering Limited",
-    "score": 65,
-    "signal": "STRONG BUY",
-    "entry": "₹637–₹645",
-    "sl": "₹626",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "EASEMYTRIP",
-    "name": "Easy Trip Planners Limited",
-    "score": 58,
-    "signal": "HOLD",
-    "entry": "₹6–₹6",
-    "sl": "₹6",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
-  },
-  {
-    "ticker": "ELGIEQUIP",
-    "name": "Elgi Equipments Limited",
-    "score": 65,
-    "signal": "STRONG BUY",
-    "entry": "₹561–₹566",
-    "sl": "₹553",
-    "win_context": "",
-    "updated_at": "2026-12-22T06:04:11.993733+00:00"
+    "updated_at": "2026-12-23T00:13:45.218325+00:00"
   }
 ]

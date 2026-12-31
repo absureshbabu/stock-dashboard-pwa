@@ -1,153 +1,143 @@
 [
   {
-    "ticker": "INFINIUM",
-    "name": "Infinium Pharmachem Limited",
-    "score": 56,
-    "signal": "WATCH & BUY",
-    "entry": "₹278",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "ANUP",
-    "name": "The Anup Engineering Limited",
-    "score": 59,
-    "signal": "WATCH & BUY",
-    "entry": "₹1,593",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "MONOMARK",
-    "name": "Monomark Engineering (India) Limited",
-    "score": 55,
-    "signal": "WATCH & BUY",
-    "entry": "₹95",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "SRGHFL",
-    "name": "SRG Housing Finance Limited",
+    "ticker": "MITTAL",
+    "name": "Mittal Life Style Limited",
     "score": 50,
     "signal": "WATCH & BUY",
-    "entry": "₹83",
+    "entry": "₹9",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "VIVIANA",
-    "name": "Viviana Power Tech Limited",
+    "ticker": "PRISMOYO",
+    "name": "Oravel Stays Limited",
+    "score": 55,
+    "signal": "WATCH & BUY",
+    "entry": "₹17",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "WANBURY",
+    "name": "Wanbury Limited",
+    "score": 54,
+    "signal": "HOLD",
+    "entry": "₹163",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "HALDYNGL",
+    "name": "Haldyn Glass Limited",
+    "score": 65,
+    "signal": "STRONG BUY",
+    "entry": "₹171",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "MAHACOAL",
+    "name": "Mahanadi Coalfields Limited",
     "score": 58,
     "signal": "WATCH & BUY",
-    "entry": "₹655",
+    "entry": "₹128",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "ENCUBE",
-    "name": "Encube Ethicals Limited",
-    "score": 56,
-    "signal": "WATCH & BUY",
-    "entry": "₹1,068",
+    "ticker": "GANGAFORGE",
+    "name": "Ganga Forging Limited",
+    "score": 46,
+    "signal": "HOLD",
+    "entry": "₹1",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "COFORGE",
-    "name": "Coforge Limited",
-    "score": 70,
+    "ticker": "AVROIND",
+    "name": "Avro India Limited",
+    "score": 50,
     "signal": "WATCH & BUY",
-    "entry": "₹2,238",
-    "sl": "1660.04",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "KHADIM",
-    "name": "Khadim India Limited",
-    "score": 58,
-    "signal": "WATCH & BUY",
-    "entry": "₹134",
+    "entry": "₹6",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "KRISHNAGVK",
-    "name": "Krishna GVK Luxury Hotels Limited",
+    "ticker": "SHRADHA",
+    "name": "Shradha Realty Limited",
+    "score": 49,
+    "signal": "HOLD",
+    "entry": "₹28",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "IWP",
+    "name": "The Indian Wood Products Company Limited",
+    "score": 47,
+    "signal": "HOLD",
+    "entry": "₹32",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "UJINPHARMA",
+    "name": "Ujin Pharma Limited",
     "score": 53,
     "signal": "WATCH & BUY",
-    "entry": "₹284",
+    "entry": "₹190",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "UNOMINDA",
-    "name": "Uno Minda Limited",
-    "score": 70,
+    "ticker": "AEGISVOPAK",
+    "name": "Aegis Vopak Terminals Limited",
+    "score": 64,
     "signal": "STRONG BUY",
-    "entry": "₹1,411",
+    "entry": "₹309",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "DYNAMATECH",
-    "name": "Dynamatic Technologies Limited",
-    "score": 56,
-    "signal": "WATCH & BUY",
-    "entry": "₹14,689",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "POLYMED",
-    "name": "Poly Medicure Limited",
-    "score": 67,
-    "signal": "STRONG BUY",
-    "entry": "₹1,866",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "SUDARSHAN",
-    "name": "Sudarshan Pharma Industries Limited",
-    "score": 54,
-    "signal": "WATCH & BUY",
-    "entry": "₹30",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "EMAMIPAP",
-    "name": "Emami Paper Mills Limited",
-    "score": 63,
-    "signal": "STRONG BUY",
-    "entry": "₹108",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "ELITECON",
-    "name": "Elitecon International Limited",
-    "score": 45,
+    "ticker": "TIRUMALCHM",
+    "name": "Thirumalai Chemicals Limited",
+    "score": 49,
     "signal": "HOLD",
-    "entry": "₹4",
+    "entry": "₹106",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "TIPSFILMS",
+    "name": "Tips Films Limited",
+    "score": 54,
+    "signal": "HOLD",
+    "entry": "₹372",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "MASKINVEST",
+    "name": "Mask Investments Limited",
+    "score": 60,
+    "signal": "BUY NOW",
+    "entry": "₹177",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
     "ticker": "NTPCGREEN",
@@ -157,346 +147,356 @@
     "entry": "₹77",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "GODREJIND",
-    "name": "Godrej Industries Limited",
-    "score": 53,
-    "signal": "WATCH & BUY",
-    "entry": "₹1,045",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "ARFIN",
-    "name": "Arfin India Limited",
-    "score": 66,
-    "signal": "WATCH & BUY",
-    "entry": "₹114",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "FINEORG",
-    "name": "Fine Organic Industries Limited",
-    "score": 73,
-    "signal": "STRONG BUY",
-    "entry": "₹7,148",
-    "sl": "4562.96",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "MALLCOM",
-    "name": "Mallcom (India) Limited",
-    "score": 56,
-    "signal": "WATCH & BUY",
-    "entry": "₹860",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "PGHL",
-    "name": "Procter & Gamble Health Limited",
-    "score": 67,
-    "signal": "STRONG BUY",
-    "entry": "₹5,740",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "KFINTECH",
-    "name": "KFin Technologies Limited",
-    "score": 68,
-    "signal": "STRONG BUY",
-    "entry": "₹990",
-    "sl": "754.14",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "INVENTURE",
-    "name": "Inventure Growth & Securities Limited",
-    "score": 51,
-    "signal": "WATCH & BUY",
-    "entry": "₹1",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "KILITCH",
-    "name": "Kilitch Drugs (India) Limited",
+    "ticker": "SVATANTRA",
+    "name": "Svatantra Microfin Limited",
     "score": 45,
     "signal": "HOLD",
-    "entry": "₹184",
+    "entry": "₹109",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "BONDADA",
-    "name": "Bondada Engineering Limited",
-    "score": 63,
-    "signal": "STRONG BUY",
-    "entry": "₹260",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "HEGRAPHITE",
-    "name": "HEG Limited",
-    "score": 64,
-    "signal": "STRONG BUY",
-    "entry": "₹578",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "JYOTICNC",
-    "name": "Jyoti CNC Automation Limited",
-    "score": 68,
-    "signal": "STRONG BUY",
-    "entry": "₹1,190",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "EMCURE",
-    "name": "Emcure Pharmaceuticals Limited",
-    "score": 72,
-    "signal": "STRONG BUY",
-    "entry": "₹2,242",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "AJAXENGG",
-    "name": "Ajax Engineering Limited",
-    "score": 67,
-    "signal": "STRONG BUY",
-    "entry": "₹726",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "ALEMBICLTD",
-    "name": "Alembic Limited",
-    "score": 67,
-    "signal": "STRONG BUY",
-    "entry": "₹110",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "ECLERX",
-    "name": "eClerx Services Limited",
-    "score": 71,
-    "signal": "WATCH & BUY",
-    "entry": "₹1,683",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "TEMPSENS",
-    "name": "TEMPSENS INST (INDIA) LTD",
-    "score": 68,
-    "signal": "WATCH & BUY",
-    "entry": "₹604",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "SUBEXLTD",
-    "name": "Subex Limited",
-    "score": 53,
-    "signal": "WATCH & BUY",
-    "entry": "₹19",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "SPECTSTM",
-    "name": "Spectrum Talent Management Limited",
-    "score": 45,
-    "signal": "HOLD",
-    "entry": "₹54",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "S&SPOWER",
-    "name": "S&S Power Switchgear Limited",
-    "score": 50,
-    "signal": "WATCH & BUY",
-    "entry": "₹246",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "ACEVECTOR",
-    "name": "AceVector Limited",
-    "score": 48,
-    "signal": "HOLD",
-    "entry": "₹16",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "NAVA",
-    "name": "Nava Limited",
-    "score": 55,
-    "signal": "WATCH & BUY",
-    "entry": "₹520",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "RELTD",
-    "name": "Ravindra Energy Limited",
-    "score": 55,
-    "signal": "WATCH & BUY",
-    "entry": "₹142",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "INDOWIND",
-    "name": "Indowind Energy Limited",
-    "score": 54,
-    "signal": "WATCH & BUY",
-    "entry": "₹9",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
     "ticker": "CAMPUS",
     "name": "Campus Activewear Limited",
+    "score": 63,
+    "signal": "STRONG BUY",
+    "entry": "₹222",
+    "sl": "175.46",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "POWERGRID",
+    "name": "Power Grid Corporation of India Limited",
+    "score": 54,
+    "signal": "WATCH & BUY",
+    "entry": "₹274",
+    "sl": "234.39",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "JPOLYINVST",
+    "name": "Jindal Poly Investment and Finance Company Limited",
+    "score": 62,
+    "signal": "HOLD",
+    "entry": "₹1,054",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "JNPR",
+    "name": "Juniper Green Energy Limited",
     "score": 61,
     "signal": "BUY NOW",
-    "entry": "₹224",
-    "sl": "175.70",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "NEULANDLAB",
-    "name": "Neuland Laboratories Limited",
-    "score": 72,
-    "signal": "WATCH & BUY",
-    "entry": "₹23,295",
+    "entry": "₹258",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "MANIPALHOS",
-    "name": "Manipal Health Enterprises Limited",
-    "score": 67,
+    "ticker": "JPL",
+    "name": "Jio Platforms Limited",
+    "score": 58,
     "signal": "WATCH & BUY",
-    "entry": "₹798",
+    "entry": "₹1,358",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "IFBIND",
-    "name": "IFB Industries Limited",
-    "score": 61,
-    "signal": "WATCH & BUY",
-    "entry": "₹1,188",
+    "ticker": "BAJAJST",
+    "name": "Bajaj Steel Industries Limited",
+    "score": 42,
+    "signal": "HOLD",
+    "entry": "₹269",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "SWARA",
-    "name": "Swara Baby Products Limited",
-    "score": 50,
-    "signal": "WATCH & BUY",
-    "entry": "₹110",
+    "ticker": "HAZOOR",
+    "name": "Hazoor Multi Projects Limited",
+    "score": 48,
+    "signal": "HOLD",
+    "entry": "₹14",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "PREMEXPLN",
-    "name": "Premier Explosives Limited",
+    "ticker": "POONAWALLA",
+    "name": "Poonawalla Fincorp Limited",
+    "score": 66,
+    "signal": "STRONG BUY",
+    "entry": "₹526",
+    "sl": "380.76",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "BAJAJNIV",
+    "name": "Bajaj Nivesh Limited",
+    "score": 51,
+    "signal": "WATCH & BUY",
+    "entry": "₹12,510",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "EASTSILK",
+    "name": "Eastern Silk Industries Limited",
+    "score": 58,
+    "signal": "WATCH & BUY",
+    "entry": "₹131",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "BANCOINDIA",
+    "name": "Banco Products (India) Limited",
+    "score": 62,
+    "signal": "STRONG BUY",
+    "entry": "₹670",
+    "sl": "513.64",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "BRIGHTOUTD",
+    "name": "Bright Outdoor Media Limited",
     "score": 56,
     "signal": "WATCH & BUY",
-    "entry": "₹578",
+    "entry": "₹337",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "URAVIDEF",
-    "name": "Uravi Defence and Technology Limited",
-    "score": 47,
+    "ticker": "UDAYJEW",
+    "name": "Uday Jewellery Industries Limited",
+    "score": 58,
+    "signal": "WATCH & BUY",
+    "entry": "₹199",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "BRAHMINFRA",
+    "name": "Brahmaputra Infrastructure Limited",
+    "score": 64,
+    "signal": "STRONG BUY",
+    "entry": "₹159",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "BHARATRAS",
+    "name": "Bharat Rasayan Limited",
+    "score": 52,
     "signal": "HOLD",
-    "entry": "₹90",
+    "entry": "₹911",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "AHLEAST",
-    "name": "Asian Hotels (East) Limited",
-    "score": 49,
-    "signal": "HOLD",
-    "entry": "₹137",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "ADROITIND",
-    "name": "Adroit Industries (India) Limited",
-    "score": 57,
-    "signal": "HOLD",
-    "entry": "₹160",
-    "sl": "",
-    "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
-  },
-  {
-    "ticker": "MIDWESTLTD",
-    "name": "Midwest Limited",
+    "ticker": "HINDOILEXP",
+    "name": "Hindustan Oil Exploration Company Limited",
     "score": 55,
     "signal": "WATCH & BUY",
-    "entry": "₹1,002",
+    "entry": "₹203",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   },
   {
-    "ticker": "TIPSFILMS",
-    "name": "Tips Films Limited",
-    "score": 51,
+    "ticker": "MEHTAHITEC",
+    "name": "Mehta Hitech Industries Limited",
+    "score": 44,
     "signal": "HOLD",
-    "entry": "₹369",
+    "entry": "₹225",
     "sl": "",
     "win_context": "",
-    "updated_at": "2026-12-30T07:40:56.317733+00:00"
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "GICL",
+    "name": "Globe International Carriers Limited",
+    "score": 69,
+    "signal": "WATCH & BUY",
+    "entry": "₹35",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "SURYAROSNI",
+    "name": "Surya Roshni Limited",
+    "score": 50,
+    "signal": "WATCH & BUY",
+    "entry": "₹191",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "INFINIUM",
+    "name": "Infinium Pharmachem Limited",
+    "score": 56,
+    "signal": "WATCH & BUY",
+    "entry": "₹278",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "ANUP",
+    "name": "The Anup Engineering Limited",
+    "score": 59,
+    "signal": "WATCH & BUY",
+    "entry": "₹1,593",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "MONOMARK",
+    "name": "Monomark Engineering (India) Limited",
+    "score": 55,
+    "signal": "WATCH & BUY",
+    "entry": "₹95",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "SRGHFL",
+    "name": "SRG Housing Finance Limited",
+    "score": 50,
+    "signal": "WATCH & BUY",
+    "entry": "₹83",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "VIVIANA",
+    "name": "Viviana Power Tech Limited",
+    "score": 58,
+    "signal": "WATCH & BUY",
+    "entry": "₹655",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "ENCUBE",
+    "name": "Encube Ethicals Limited",
+    "score": 56,
+    "signal": "WATCH & BUY",
+    "entry": "₹1,068",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "COFORGE",
+    "name": "Coforge Limited",
+    "score": 70,
+    "signal": "WATCH & BUY",
+    "entry": "₹2,238",
+    "sl": "1656.51",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "KHADIM",
+    "name": "Khadim India Limited",
+    "score": 58,
+    "signal": "WATCH & BUY",
+    "entry": "₹134",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "KRISHNAGVK",
+    "name": "Krishna GVK Luxury Hotels Limited",
+    "score": 53,
+    "signal": "WATCH & BUY",
+    "entry": "₹284",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "UNOMINDA",
+    "name": "Uno Minda Limited",
+    "score": 70,
+    "signal": "STRONG BUY",
+    "entry": "₹1,411",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "NRAIL",
+    "name": "N R Agarwal Industries Limited",
+    "score": 61,
+    "signal": "BUY NOW",
+    "entry": "₹765",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "MENNPIS",
+    "name": "Menon Pistons Limited",
+    "score": 57,
+    "signal": "WATCH & BUY",
+    "entry": "₹73",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "NITCO",
+    "name": "NITCO Limited",
+    "score": 51,
+    "signal": "WATCH & BUY",
+    "entry": "₹71",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "VINNY",
+    "name": "Vinny Overseas Limited",
+    "score": 45,
+    "signal": "HOLD",
+    "entry": "₹1",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
+  },
+  {
+    "ticker": "MKPL",
+    "name": "M. K. Proteins Limited",
+    "score": 44,
+    "signal": "HOLD",
+    "entry": "₹4",
+    "sl": "",
+    "win_context": "",
+    "updated_at": "2026-12-31T09:38:31.708141+00:00"
   }
 ]
